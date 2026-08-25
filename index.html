@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Habiba Akter — Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Habiba Akter — Backend/Full-Stack Engineer, CUET CSE graduate, competitive programmer."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- ===================== FIXED INTRO PANEL ===================== -->
+      <header class="intro">
+        <div class="intro__inner">
+          <p class="eyebrow">Portfolio</p>
+          <h1 class="intro__name">Habiba Akter</h1>
+          <h2 class="intro__role">Backend &amp; Full-Stack Engineer</h2>
+
+          <p class="intro__bio">
+            Recent CSE graduate from CUET who builds backend systems — queues,
+            APIs, and the occasional machine-learning pipeline that explains its
+            own decisions. Grounded in a competitive-programming habit of 400+
+            solved problems.
+          </p>
+
+          <p class="status">
+            <span class="status__dot" aria-hidden="true"></span>
+            Open to Software / Backend Engineer roles
+          </p>
+
+          <nav class="intro__nav" aria-label="Section navigation">
+            <ul>
+              <li>
+                <a href="#projects" data-target="projects"
+                  ><span class="nav-line"></span>Projects</a
+                >
+              </li>
+              <li>
+                <a href="#thesis" data-target="thesis"
+                  ><span class="nav-line"></span>Thesis</a
+                >
+              </li>
+              <li>
+                <a href="#skills" data-target="skills"
+                  ><span class="nav-line"></span>Skills</a
+                >
+              </li>
+              <li>
+                <a href="#contact" data-target="contact"
+                  ><span class="nav-line"></span>Contact</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- TODO: replace every href="#" below with your real profile links -->
+        <ul class="intro__social">
+          <li>
+            <a href="mailto:akt.habiba542@gmail.com" aria-label="Email"
+              >Email</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://github.com/doraemon542"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              >GitHub</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/habiba-akter-793484260/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              >LinkedIn</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://codeforces.com/profile/Doraemon542"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Codeforces"
+              >Codeforces</a
+            >
+          </li>
+        </ul>
+      </header>
+
+      <!-- Mobile top bar -->
+      <div class="mobile-bar">
+        <span class="mobile-bar__name">Habiba Akter</span>
+        <button
+          class="mobile-bar__toggle"
+          id="navToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav
+        class="mobile-nav"
+        id="mobileNav"
+        aria-label="Mobile section navigation"
+      >
+        <a href="#projects">Projects</a>
+        <a href="#thesis">Thesis</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- ===================== SCROLLING CONTENT ===================== -->
+      <main class="content">
+        <!-- ---------- PROJECTS ---------- -->
+        <section id="projects" class="section">
+          <p class="section__label">01 — Selected Work</p>
+          <h3 class="section__title">Projects</h3>
+
+          <div class="project-list">
+            <article class="project project--featured">
+              <div class="project__meta">
+                <span class="project__year">2026</span>
+                <span class="project__badge">Featured</span>
+              </div>
+              <h4 class="project__title">AI Support Inbox</h4>
+              <ul class="project__points">
+                <li>
+                  Built a full-stack support ticketing system with queued job
+                  processing and AI-assisted draft replies, pushed to the UI
+                  live over WebSockets.
+                </li>
+                <li>
+                  Fixed a silent BullMQ failure — jobs were dying with no logs
+                  or retries — by wiring up <code>failed</code>/<code
+                    >stalled</code
+                  >
+                  event listeners to surface errors properly.
+                </li>
+                <li>
+                  Resolved a circular NestJS dependency by restructuring modules
+                  instead of patching it with <code>forwardRef()</code>.
+                </li>
+                <li>
+                  Swapped the AI provider from Anthropic to Gemini mid-build and
+                  made the model name config-driven after Gemini kept
+                  deprecating versions.
+                </li>
+              </ul>
+              <p class="project__stack">
+                NestJS · Prisma · PostgreSQL · BullMQ · Redis · WebSockets ·
+                Next.js
+              </p>
+              <div class="project__links">
+                <a
+                  href="https://github.com/doraemon542/ai-support"
+                  class="project__link"
+                  >View code →</a
+                >
+                <a
+                  href="https://ai-support-frontend-p4bj2tp4v-riseatseven.vercel.app/"
+                  class="project__link"
+                  >Live demo →</a
+                >
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project__meta">
+                <span class="project__year">2025</span>
+              </div>
+              <h4 class="project__title">SoulShare — Real-Time Chat App</h4>
+              <ul class="project__points">
+                <li>
+                  Built a WhatsApp-like messaging platform with real-time
+                  delivery, typing indicators, seen receipts, and unread message
+                  badges using Socket.io.
+                </li>
+                <li>
+                  Fixed a duplicate message bug by deduplicating incoming socket
+                  events against existing state before rendering.
+                </li>
+                <li>
+                  Resolved a stale-closure bug in unread count logic by ensuring
+                  event handlers always read the latest state.
+                </li>
+                <li>
+                  Deferred auto-scroll until full message load to fix
+                  conversations opening at the oldest message instead of the
+                  latest.
+                </li>
+              </ul>
+              <p class="project__stack">
+                React.js · Node.js · Socket.io · MongoDB · Zustand
+              </p>
+              <div class="project__links">
+                <a
+                  href="https://github.com/doraemon542/SoulShare"
+                  class="project__link"
+                  >View code →</a
+                >
+
+                <a href="https://soulshare.onrender.com/" class="project__link"
+                  >Live demo →</a
+                >
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project__meta">
+                <span class="project__year">2025</span>
+              </div>
+              <h4 class="project__title">SNK Hall Voice</h4>
+              <ul class="project__points">
+                <li>
+                  Built a hall management platform where students submit
+                  complaints, track their status, and view admin announcements.
+                </li>
+                <li>
+                  Designed RESTful APIs with JWT-based route protection across 3
+                  roles — Student, Admin, and Super Admin.
+                </li>
+                <li>
+                  Enabled admins to update complaint status (pending/resolved)
+                  and super admins to create and manage admin accounts.
+                </li>
+              </ul>
+              <p class="project__stack">
+                React · Node.js · Express · MongoDB · Bootstrap
+              </p>
+              <div class="project__links">
+                <a
+                  href="https://github.com/doraemon542/SNKhallVoice"
+                  class="project__link"
+                  >View code →</a
+                >
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project__meta">
+                <span class="project__year">2024</span>
+              </div>
+              <h4 class="project__title">Food Ordering App</h4>
+              <ul class="project__points">
+                <li>
+                  Built a full ordering flow — browse menu, add to cart, and
+                  checkout — on the MERN stack.
+                </li>
+                <li>
+                  Implemented cart state management so quantities and totals
+                  update in real time as items are added or removed.
+                </li>
+                <li>
+                  Added user authentication so orders and order history stay
+                  tied to a logged-in account.
+                </li>
+              </ul>
+              <p class="project__stack">MongoDB · Express · React · Node.js</p>
+              <div class="project__links">
+                <a
+                  href="https://github.com/doraemon542/umm_yumm"
+                  class="project__link"
+                  >View code →</a
+                >
+                <a
+                  href="https://doraemon542.github.io/umm_yumm/"
+                  class="project__link"
+                  >Live demo →</a
+                >
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project__meta">
+                <span class="project__year">2024</span>
+              </div>
+              <h4 class="project__title">Online Shopping Platform</h4>
+              <ul class="project__points">
+                <li>
+                  Built an e-commerce platform covering product catalog
+                  browsing, cart management, and order placement.
+                </li>
+                <li>
+                  Designed REST APIs for product listing, cart operations, and
+                  order creation.
+                </li>
+                <li>
+                  Added category-based filtering so users can narrow products
+                  before checkout.
+                </li>
+              </ul>
+              <p class="project__stack">MongoDB · Express · React · Node.js</p>
+              <div class="project__links">
+                <a
+                  href="https://github.com/doraemon542/ecom_web"
+                  class="project__link"
+                  >View code →</a
+                >
+                <a
+                  href="https://doraemon542.github.io/ecom_web/"
+                  class="project__link"
+                  >Live demo →</a
+                >
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ---------- THESIS ---------- -->
+        <section id="thesis" class="section">
+          <p class="section__label">02 — Research</p>
+          <h3 class="section__title">
+            Pregnancy Risk Prediction with ML &amp; XAI
+          </h3>
+          <p class="section__sub">
+            CUET, Dept. of CSE — Supervised by Dr. Mahfuzulhoq Chowdhury
+          </p>
+
+          <p class="section__desc">
+            A machine-learning system that classifies maternal health risk into
+            four clinically grounded tiers, built on a 4,000-record dataset and
+            validated against WHO, FIGO, and DGHS guidelines. The core
+            contribution pairs strong predictive performance with
+            explainability, so a clinician can see why the model made a given
+            call — not just the call itself.
+          </p>
+
+          <div class="metric-grid">
+            <div class="metric">
+              <span class="metric__value">94.83%</span>
+              <span class="metric__label">Accuracy</span>
+            </div>
+            <div class="metric">
+              <span class="metric__value">93.84%</span>
+              <span class="metric__label">Macro F1-score</span>
+            </div>
+            <div class="metric">
+              <span class="metric__value">684→17</span>
+              <span class="metric__label">Features engineered down to</span>
+            </div>
+            <div class="metric">
+              <span class="metric__value">9</span>
+              <span class="metric__label">Classifiers benchmarked</span>
+            </div>
+          </div>
+
+          <ul class="detail-list">
+            <li>
+              <strong>Risk tiers —</strong> Low / Medium / High / Critical,
+              aligned to WHO, FIGO, and DGHS clinical rules.
+            </li>
+            <li>
+              <strong>Feature selection —</strong> ensemble of Chi-Square,
+              ANOVA, RFECV, SHAP, and Borda Count voting, narrowing 280
+              engineered features to 17.
+            </li>
+            <li>
+              <strong>Modeling —</strong> nine classifiers tuned across four
+              dataset variants, stacked into a final XGBoost + LightGBM + Random
+              Forest ensemble with a logistic-regression meta-learner.
+            </li>
+            <li>
+              <strong>Explainability —</strong> SHAP and LIME used throughout to
+              make individual predictions interpretable for clinical review.
+            </li>
+          </ul>
+        </section>
+
+        <!-- ---------- SKILLS ---------- -->
+        <section id="skills" class="section">
+          <p class="section__label">03 — Toolkit</p>
+          <h3 class="section__title">Skills</h3>
+
+          <div class="skills-grid">
+            <div class="skills-group">
+              <h4>Backend</h4>
+              <p>
+                Node.js, NestJS, Express.js, Prisma, PostgreSQL, MongoDB, Redis,
+                BullMQ, WebSockets
+              </p>
+            </div>
+            <div class="skills-group">
+              <h4>Frontend</h4>
+              <p>React, Next.js, JavaScript, HTML/CSS</p>
+            </div>
+            <div class="skills-group">
+              <h4>Machine Learning</h4>
+              <p>
+                Python, scikit-learn, XGBoost, LightGBM, CatBoost, SHAP/LIME
+                (XAI)
+              </p>
+            </div>
+            <div class="skills-group">
+              <h4>Fundamentals</h4>
+              <p>
+                Data Structures &amp; Algorithms, Competitive Programming (C++),
+                Git/GitHub
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------- CONTACT ---------- -->
+        <section id="contact" class="section section--last">
+          <p class="section__label">04 — Get in touch</p>
+          <h3 class="section__title">Let's talk</h3>
+          <p class="section__desc">
+            Open to backend, full-stack, and software engineering roles — in
+            Bangladesh or remote. Fastest way to reach me is email.
+          </p>
+
+          <!-- TODO: replace every href="#" below with your real links -->
+          <ul class="contact-list">
+            <li>
+              <a href="mailto:akt.habiba542@gmail.com"
+                >akt.habiba542@gmail.com</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://github.com/doraemon542"
+                target="_blank"
+                rel="noopener noreferrer"
+                >github.com/doraemon542</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/habiba-akter-793484260/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >linkedin.com/in/habiba-akter</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://codeforces.com/profile/Doraemon542"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Codeforces Profile</a
+              >
+            </li>
+          </ul>
+
+          <footer class="footer">
+            <p>Built with HTML, CSS &amp; JS · Deployed on GitHub Pages</p>
+          </footer>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
